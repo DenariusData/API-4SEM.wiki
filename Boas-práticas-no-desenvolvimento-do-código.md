@@ -1,12 +1,13 @@
-# Documentação do Backend - API
+# Visão Geral da Documentação
 
-## Visão Geral da Documentação
-
-Esta documentação foi elaborada com a intenção de padronizar e guiar o desenvolvimento do backend do projeto, visando um código limpo, organizado e de fácil entendimento, facilitando assim o acoplamento de novas features e a manutenção da aplicação. As tecnologias utilizadas serão o **Spring Boot** e o **PostgreSQL**.
+Esta documentação foi elaborada com a intenção de padronizar e guiar o desenvolvimento do projeto, visando um código limpo, organizado e de fácil entendimento, facilitando assim o acoplamento de novas features e a manutenção da aplicação.
 
 ---
 
-## 1. Configuração do Ambiente de Desenvolvimento
+# Backend:
+
+<details>
+<summary><h4>1. Configuração do Ambiente de Desenvolvimento</h4></summary>
 
 Para começar a trabalhar no projeto, você precisará das seguintes ferramentas:
 
@@ -14,6 +15,7 @@ Para começar a trabalhar no projeto, você precisará das seguintes ferramentas
 - **Maven**: Para gerenciar as dependências do projeto.
 - **PostgreSQL**: O banco de dados utilizado.
 - **Editor de Código/IDE**:  Por padrão, utilizaremos o [IntelliJ Idea](https://www.jetbrains.com/idea/download/?section=linux). Recomendamos a utilização da versão Ultimate.
+- **Docker**: Para a padronização do ambiente de desenvolvimento, utilizaremos os containers do [Docker](https://docs.docker.com/engine/install/).
 
 ### 1.1. Configuração do Banco de Dados
 
@@ -27,10 +29,10 @@ spring.datasource.username=your_username
 spring.datasource.password=your_password
 spring.jpa.hibernate.ddl-auto=update
 ```
+</details>
 
----
-
-## 2. Estrutura do Projeto e Padrões de Código
+<details>
+<summary><h4>2. Estrutura do Projeto e Padrões de Código</h4></summary>
 
 ### 2.1. Arquitetura
 
@@ -67,9 +69,10 @@ public class MyServiceImpl implements MyService {
 }
 ```
 
----
+</details>
 
-## 3. Documentação da API
+<details>
+<summary><h4>3. Documentação da API</h4></summary>
 
 A documentação dos endpoints é gerada automaticamente usando **Swagger-UI**.
 
@@ -78,21 +81,19 @@ Para visualizar a documentação:
 1. Inicie a aplicação.
 2. Acesse o seguinte URL no seu navegador: `http://localhost:8080/swagger-ui.html`
 
----
+</details>
 
-## 4. Fluxo de Trabalho e Contribuição
+# Fluxo de Trabalho e Contribuição
 
 ### 4.1. Gerenciamento de Branches
 
-- A branch principal é `main` , porém a cada sprint, uma branch será criada com o nome ‘develop’ e o número da sprint (ex.: `develop-1`).
+- A branch principal é `main` , porém a cada sprint, uma branch será criada com o nome ‘Sprint’ e o número da sprint (ex.: `Sprint-1`).
 - Para novas funcionalidades ou correções, crie uma branch a partir da `develop` em vigência com o prefixo da task que será desenvolvida naquela branch (ex.: `APP-001`), o tipo da task, como **`feature/`**, **`fix/`** ou **`refactor/`** seguido de uma descrição concisa (ex: `APP-001feature/user-management`).
 
 ### 4.2. Commits
 
-- Os commits vão seguir o padrão proposto no [Conventional Commits](https://medium.com/linkapi-solutions/conventional-commits-pattern-3778d1a1e657). Aqui vai um resumo da utilização:
-
-<aside>
-<img src="https://www.notion.so/icons/arrow-up-line_gray.svg" alt="https://www.notion.so/icons/arrow-up-line_gray.svg" width="40px" />
+<details>
+<summary><h4>Os commits vão seguir o padrão proposto no <a href="https://medium.com/linkapi-solutions/conventional-commits-pattern-3778d1a1e657">Conventional Commits.</a></h4></summary>
 
 **`feat`**: Para uma nova funcionalidade no código. Exemplo: `feat: add user authentication endpoint`.
 
@@ -107,8 +108,7 @@ Para visualizar a documentação:
 **`test`**: Para a criação ou alteração de testes (unitários, de integração, etc.). Exemplo: `test: add unit tests for login service`.
 
 **`chore`**: Para mudanças em tarefas de build, scripts ou outras ferramentas que não afetam o código de produção. Exemplo: `chore: update dependencies in pom.xml`.
-
-</aside>
+</details>
 
 ### 4.3. Pull Requests (PRs)
 
@@ -117,4 +117,49 @@ Ao abrir uma PR, siga este guia:
 1. **Título**: Use um título claro e descritivo (ex: "feat: Adiciona endpoint para criar usuário").
 2. **Descrição**: Inclua um resumo das alterações, o problema que a PR resolve e as funcionalidades adicionadas. Se houver issues no Jira ou GitHub, referencie-as.
 3. **Revisão**: Marque pelo menos um revisor para avaliar o código. A PR só será validada após a aprovação de pelo menos um revisor.
-4. **Validação**: Após a aprovação, a PR pode ser mergeada na branch `main`.
+4. **Validação**: Após a aprovação, a PR pode ser mergeada na branch da sprint atual (`Sprint-X`).
+
+<details>
+<summary><h4>Quando for fazer uma Code Review, siga este guia:</h4></summary>
+
+### 1. Entenda o Contexto
+
+**Leia a Descrição do PR:** Antes de começar a revisar o código, leia a descrição do PR para entender o que está sendo alterado e por quê
+
+**Verifique o PBI Relacionado:** Caso a descrição do PR não seja o suficiente para entender os requisitos e as expectativas verifique o PBI relacionado.
+
+### 2. Teste o Código
+
+**Verifique os Testes:** Certifique-se de que os testes existentes estão passando, caso esteja quebrados, relatar e não revisar o PR.
+
+**Execute o Código:** Se possível, baixe e execute o código localmente para ver como ele se comporta.
+
+### 3. Analise o Código
+
+**Leia o Código com Atenção:** Preste atenção à lógica, à clareza e à estrutura do código.
+
+**Considere a Legibilidade:** O código é fácil de ler e entender? Sugira melhorias se necessário.
+
+**Siga as Convenções de Código:** Verifique se o código segue as diretrizes de estilo da equipe.
+
+### 4. Sobre comunicação
+
+**Seja Específico:** Ao apontar problemas, seja específico sobre o que precisa ser corrigido e por quê.
+
+**Use Comentários Claros:** Ao deixar comentários, use uma linguagem clara e amigável.
+
+**Discuta Mudanças:** Se houver desacordos sobre uma implementação, discuta abertamente com o autor do PR.
+
+### 5. Acompanhe as Respostas
+
+**Esteja Disponível para Perguntas:** O autor do PR pode ter dúvidas sobre seus comentários. Esteja disponível para discutir.
+
+### 6. Aprovação e Merge
+
+**Aprovação:** Se tudo estiver correto, aprove o PR.
+
+**Merge:** Siga o processo de merge do time, garantindo que a branch principal permaneça estável.
+
+</details>
+
+> Fazer um bom review de Pull Request (PR) é fundamental para garantir a qualidade do código e a colaboração eficaz entre os membros da equipe.
