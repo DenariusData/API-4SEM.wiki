@@ -7,7 +7,7 @@ Esta documentação foi elaborada com a intenção de padronizar e guiar o desen
 # Backend:
 
 <details>
-<summary><h4>1. Configuração do Ambiente de Desenvolvimento</h4></summary>
+<summary><h3>1. Configuração do Ambiente de Desenvolvimento</h3></summary>
 
 Para começar a trabalhar no projeto, você precisará das seguintes ferramentas:
 
@@ -32,7 +32,7 @@ spring.jpa.hibernate.ddl-auto=update
 </details>
 
 <details>
-<summary><h4>2. Estrutura do Projeto e Padrões de Código</h4></summary>
+<summary><h3>2. Estrutura do Projeto e Padrões de Código</h3></summary>
 
 ### 2.1. Arquitetura
 
@@ -72,7 +72,7 @@ public class MyServiceImpl implements MyService {
 </details>
 
 <details>
-<summary><h4>3. Documentação da API</h4></summary>
+<summary><h3>3. Documentação da API</h3></summary>
 
 A documentação dos endpoints é gerada automaticamente usando **Swagger-UI**.
 
@@ -85,12 +85,12 @@ Para visualizar a documentação:
 
 # Fluxo de Trabalho e Contribuição
 
-### 4.1. Gerenciamento de Branches
+### 1. Gerenciamento de Branches
 
 - A branch principal é `main` , porém a cada sprint, uma branch será criada com o nome ‘Sprint’ e o número da sprint (ex.: `Sprint-1`).
 - Para novas funcionalidades ou correções, crie uma branch a partir da `develop` em vigência com o prefixo da task que será desenvolvida naquela branch (ex.: `APP-001`), o tipo da task, como **`feature/`**, **`fix/`** ou **`refactor/`** seguido de uma descrição concisa (ex: `APP-001feature/user-management`).
 
-### 4.2. Commits
+### 2. Commits
 
 <details>
 <summary><h4>Os commits vão seguir o padrão proposto no <a href="https://medium.com/linkapi-solutions/conventional-commits-pattern-3778d1a1e657">Conventional Commits.</a></h4></summary>
@@ -110,7 +110,7 @@ Para visualizar a documentação:
 **`chore`**: Para mudanças em tarefas de build, scripts ou outras ferramentas que não afetam o código de produção. Exemplo: `chore: update dependencies in pom.xml`.
 </details>
 
-### 4.3. Pull Requests (PRs)
+### 3. Pull Requests (PRs)
 
 Ao abrir uma PR, siga este guia:
 
