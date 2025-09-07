@@ -4,10 +4,50 @@ Esta documentação foi elaborada com a intenção de padronizar e guiar o desen
 
 ---
 
+# Frontend:
+
+<details>
+<summary><h3>1. Configuração do Ambiente de Desenvolvimento</h3></summary>
+
+Para começar a trabalhar no projeto, você precisará das seguintes ferramentas:
+
+- **Node**: É um ambiente de execução para JavaScript fora do navegador, para rodar scripts JavaScript. [Node](https://nodejs.org/pt)
+- **Node Package Manager (NPM)**: Gerencia os pacotes do Node. Serve para instalar, atualizar e gerenciar bibliotecas do projeto. [NPM](https://www.npmjs.com/)
+- **Node Version Manager (NVM)**: Utilizado para controlar mais facilmente a trocar de versões do Node que estão disponíveis para o projeto. [NVM](https://github.com/nvm-sh/nvm?tab=readme-ov-file#readme)
+
+</details>
+
+<details>
+<summary><h3>2. Estrutura do Projeto e Padrões de Código</h3></summary>
+
+### 2.1. Arquitetura
+
+O projeto é organizado com base nos seguintes pacotes, seguindo uma arquitetura modular:
+- `views`: Telas ou páginas principais do módulo.
+- `components`: Componentes reutilizáveis do módulo.
+- `routers`: Definições de rotas do módulo.
+- `services`: Serviços para requisições HTTP ou lógica de negócio.
+- `mock`: Respostas simuladas das requisições HTTP feitas ao backend.
+- `store`: Gerenciamento de estado (Vuex, Pinia, etc.), se necessário.
+- `utils`: Funções utilitárias específicas do módulo.
+
+### 2.2. Boas Práticas e Padrões de Código
+
+- **Idioma**: O código, incluindo nomes de arquivos, métodos e variáveis, deve ser em **inglês**.
+- **Estilização**: Manter estilos com tag **scoped** dentro do componente, para que não haja vazamento de estilos.
+- **Mock**: Manutenção de lógicas para todos os endpoints existentes. É necessário que o projeto inteiro funcione quando mockado.
+- **Tratamento de erros**: Implementar tratamento de erros em requisições e fluxos críticos.
+- **Componentização**: Dividir a interface em componentes reutilizáveis e de responsabilidade única.
+- **Organização de Pastas**: Seguir uma estrutura de pastas modular e consistente.
+- **Sem código morto**: Remover código, arquivos e imports não utilizados.
+
+</details>
+
 # Backend:
 
 <details>
 <summary><h3>1. Configuração do Ambiente de Desenvolvimento</h3></summary>
+
 
 Para começar a trabalhar no projeto, você precisará das seguintes ferramentas:
 
