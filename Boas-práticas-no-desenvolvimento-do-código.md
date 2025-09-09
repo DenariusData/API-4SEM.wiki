@@ -127,7 +127,7 @@ Para visualizar a documentação:
 
 ### 1. Gerenciamento de Branches
 
-- A branch principal é `main` , porém a cada sprint, uma branch será criada com o nome ‘Sprint’ e o número da sprint (ex.: `Sprint-1`).
+- A branch principal é `main` , porém a cada sprint, uma branch será criada com o nome ‘sprint’ e o número da sprint (ex.: `sprint-1`).
 - Para novas funcionalidades ou correções, crie uma branch a partir da `develop` em vigência com o prefixo da task que será desenvolvida naquela branch (ex.: `APP-001`), o tipo da task, como **`feature/`**, **`fix/`** ou **`refactor/`** seguido de uma descrição concisa (ex: `APP-001/feature-user-management`).
 
 ### 2. Commits
