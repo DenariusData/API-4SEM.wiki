@@ -45,17 +45,21 @@ Sprint 3:
 
 - Pontos a se destacar: disponibilizaremos a você o link do nosso GitHub. Nele, você encontrará um passo a passo para instalação e configuração de todo o sistema — incluindo quais aplicativos utilizar, comandos necessários, como conectar o front-end ao back-end e como iniciar a aplicação. Todo o material estará organizado por pastas (repositórios) e documentado da melhor forma possível.
 ```
+
 <br />
 <b>Resposta do cliente:</b>
 <br />
+
 ```
 No meu entendimento, as fases estão bem descritas e os entregáveis ficaram claros pra mim.
 Acredito que os itens listados atendam a todas as expectativas da Prefeitura, porém como não tive oportunidade de conversar com o Dérik depois da última reunião sobre essa pauta, preciso esperar sua volta para dar como certo o meu entendimento.
 ```
+
 <br />
 <b>(10/09)</b>
 <br />
 Perguntamos e informamos ao cliente:
+
 ```
 Critérios de mobilidade
 1. Congestionamento (velocidade % da regulamentada)
@@ -103,16 +107,20 @@ Sem dados → NULL
 
 Ex.: Av. Dr. Nelson D’Ávila – 38% acima do limite → Nível 5
 ```
+
 <br />
 Resposta do cliente:
 <br />
+
 ```
 Inicialmente, podem seguir com os critérios indicados, acredito que isso estando como uma entrega parametrizável, atenda ao esperado.
 ```
+
 <br />
 <b>(13/09)</b>
 <br />
 Informamos ao cliente:
+
 ```
 Durante a análise dos dados identificamos uma diferença na divisão territorial: no documento que recebemos trabalhamos com 5 zonas principais (Norte, Sul, Leste, Oeste e Centro).
 No entanto, no site oficial da Prefeitura de São José dos Campos constam 6 zonas, desconsiderando São Francisco Xavier.
@@ -125,13 +133,16 @@ Os agentes de mobilidade que estiverem em campo para receber os alertas, como po
 E como é atribuída essa área que ele cobre? São bairros? Ou um conjunto de ruas e avenidas?
 Estávamos pensando em separar essas "áreas" por radares, por exemplo, esse agente "João" vai cobrir 10 ruas que temos informações de radares nessa semana, mas semana que vem ele cobre outras 10 ruas. Faz sentido essa divisão?
 ```
+
 <br />
 Resposta do cliente:
 <br />
+
 ```
 Quanto a primeira pergunta, sugiro usar as 6 zonas da Prefeitura.
 Quanto à área de atuação dos agentes de mobilidade, não posso afirmar com certeza, preciso confirmar...
 
 Confirmei com o Dérik, quanto a atuação dos agentes de mobilidade e não há padrão de onde os agentes irão trabalhar.
 ```
+
 </details>
