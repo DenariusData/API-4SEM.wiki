@@ -159,4 +159,26 @@ Quanto à área de atuação dos agentes de mobilidade, não posso afirmar com c
 Confirmei com o Dérik, quanto a atuação dos agentes de mobilidade e não há padrão de onde os agentes irão trabalhar.
 ```
 
+<br />
+<b>(21/09)</b>
+<br />
+Informamos ao cliente:
+
+```
+Boa noite. Fizemos esse documento para a parte de critérios, gostaríamos de saber se vvocês tem algo a adicionar ou corrigir.
+E também, identificamos que no id do radar, o último número parece representar a faixa da vida. Podeira confirmar se entendemos corretamente? Pois vamos usar isso para um dos cálculos.
+https://docs.google.com/document/d/1nYMk8_eNSb3n_O1GIcC_0TNi-E5IPQmiVWSlxsdCkDQ/edit?usp=drive_link
+```
+
+<br />
+Resposta do cliente:
+<br />
+
+```
+Bom dia!
+Augusto, é isso mesmo, o último número representa a faixa da via. Dérik conseguiu a informação.
+```
+
+OBS: Não obtivemos resposta sobre o documento enviado, aceitamos como correto.
+
 </details>
