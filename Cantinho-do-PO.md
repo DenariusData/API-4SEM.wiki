@@ -21,7 +21,7 @@ Total (sprint): 116 horas
 - Colocar tela do dashboard junto da tela da home (mapa)
 - Possibilidade do usuário adicionar, editar e deletar critérios
 
-Sugestões do Mineda:
+### Sugestões do Mineda:
 - Dicionário de termos
 - Adotar padrão de medidas (grupo usando 4 níveis e grupo usando 5 níveis)
 - Na apresentação da sprint 2 também apresentar o que foi feito na sprint 1
@@ -194,4 +194,46 @@ Augusto, é isso mesmo, o último número representa a faixa da via. Dérik cons
 
 OBS: Não obtivemos resposta sobre o documento enviado, aceitamos como correto.
 
+</details>
+
+## Sprint 2
+
+### Feedback do cliente
+
+- TODO
+
+### Sugestões do Mineda:
+
+-  TODO
+
+<details>
+<summary>Comunicação com o cliente</summary>
+<b>(xx/xx)</b>
+<br />
+Informamos ao cliente:
+
+```
+TODO
+```
+</details>
+
+## Sprint 3
+
+### Feedback do cliente
+
+- TODO
+
+### Sugestões do Mineda:
+
+- TODO
+
+<details>
+<summary>Comunicação com o cliente</summary>
+<b>(xx/xx)</b>
+<br />
+Informamos ao cliente:
+
+```
+TODO
+```
 </details>
