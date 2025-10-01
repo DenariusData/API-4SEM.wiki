@@ -14,8 +14,21 @@ Total (sprint): 116 horas
 
 # Documentação
 
+## Sprint 1
+
+### Feedback do cliente
+
+- Colocar tela do dashboard junto da tela da home (mapa)
+- Possibilidade do usuário adicionar, editar e deletar critérios
+
+Sugestões do Mineda:
+- Dicionário de termos
+- Adotar padrão de medidas (grupo usando 4 níveis e grupo usando 5 níveis)
+- Na apresentação da sprint 2 também apresentar o que foi feito na sprint 1
+- Utilizar cache nas consultas para performance
+
 <details>
-<summary>Sprint 1</summary>
+<summary>Comunicação com o cliente</summary>
 <b>(05/09)</b>
 <br />
 Informamos ao cliente:
