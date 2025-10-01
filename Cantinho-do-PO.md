@@ -1,16 +1,16 @@
 # Horas dedicadas por dev
 
-Augusto: 6h semanais (18h sprint)
-Beatriz: 6h semanais (18h sprint)
-Caio: (9h sprint)
-Davi: (h sprint)
-João: 5h semanais (15h sprint)
-Rafael: 4h semanais (12h sprint)
-Tiago B.: 5h semanais (15h sprint)
-Tiago R.: 4h semanais (12h sprint)
-Victor: (14h sprint)
+Augusto: 3h (código) / 3h (documentação) semanais (9h código / 9h documentação sprint) </br>
+Beatriz (SM): 4h (código) / 2h (documentação) semanais (12h código / 6h documentação sprint) </br>
+Caio: (9h sprint) </br>
+Davi: 6h semanais (18h sprint) </br>
+João: 5h semanais (15h sprint) </br>
+Rafael: 4h semanais (12h sprint) </br>
+Tiago B.: 5h semanais (15h sprint) </br>
+Tiago R.: 4h semanais (12h sprint) </br>
+Victor: (14h sprint) </br>
 
-Total: 
+Total (sprint): 116 horas
 
 # Documentação
 
