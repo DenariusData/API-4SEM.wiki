@@ -1,3 +1,17 @@
+# Horas dedicadas por dev
+
+Augusto: 6h semanais (18h sprint)
+Beatriz: 6h semanais (18h sprint)
+Caio: (9h sprint)
+Davi: (h sprint)
+João: 5h semanais (15h sprint)
+Rafael: 4h semanais (12h sprint)
+Tiago B.: 5h semanais (15h sprint)
+Tiago R.: 4h semanais (12h sprint)
+Victor: (14h sprint)
+
+Total: 
+
 # Documentação
 
 <details>
