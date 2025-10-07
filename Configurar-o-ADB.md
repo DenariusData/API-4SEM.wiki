@@ -2,10 +2,7 @@
 
 Este guia detalha os passos para configurar o acesso ao Oracle Autonomous Database (ADB) para o projeto, utilizando o *wallet* e as credenciais fornecidas.
 
-<details>
-<summary>:camera: GIF</summary>
 ![idea64_mvZjsZpJZR](https://github.com/user-attachments/assets/bc146d3b-d751-40bc-ac8d-39e722fd919a)
-</details>
 
 ## 1\. Configuração do *Wallet* de Acesso
 
