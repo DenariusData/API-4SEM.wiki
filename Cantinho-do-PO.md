@@ -249,7 +249,7 @@ Pensando na importância em se manter o prazo de entrega, entendo a alteração 
 ```
 
 <br />
-Réplica:
+Réplica (PO):
 <br />
 
 ```
@@ -278,7 +278,7 @@ Fique à vontade para navegar como desejar
 ```
 
 <br />
-Tréplica:
+Tréplica (Cliente):
 <br />
 
 ```
@@ -293,7 +293,7 @@ Estamos no caminho!!!
 ```
 
 <br />
-Resposta:
+Resposta (PO):
 <br />
 
 ```
@@ -306,7 +306,7 @@ Mas a ideia é na terceira sprint deixar como editável, conforme foi pedido pel
 Uma dúvida: o filtro sugerido para selecionar as vias seria na parte de dashboards?
 ```
 
-A partir de então, <b>NÂO</b> tivemos mais respostas do cliente.
+<b>A partir de então, NÂO tivemos mais respostas do cliente</b>
 
 <b>(20/10)</b>
 <br />
@@ -329,7 +329,20 @@ Informamos ao cliente:
 Boa noite, Márcia.
 Conversei com o Garcia sobre o disparo do alerta e acordamos que podia ser por Telegram, a princípio. Se for o caso de mudar, favor avisar que podemos ver como alocar isso na terceira sprint
 ```
+</details>
 
+## Sprint 3
+
+### Feedback do cliente
+
+- TODO
+
+### Sugestões do Mineda:
+
+- TODO
+
+<details>
+<summary>Comunicação com o cliente</summary>
 <b>(30/10)</b>
 <br />
 Informamos ao cliente:
@@ -367,27 +380,5 @@ Também gostaria de alinhar que devido ao tempo disponível pela equipe, gostar�
 2. Criação, edição e deleção de indicadores pelo usuário - sabemos que foi uma sugestão do Dérik, mas no momento a parte de indicadores é uma funcionalidade que está funcionando, e gostaríamos de fazer entregas de novas funcionalidades, para tornar o projeto bem integrado como um todo
 
 Fico no aguardo para saber se devemos fazer alguma alteração neste planejamento
-```
-
-</details>
-
-## Sprint 3
-
-### Feedback do cliente
-
-- TODO
-
-### Sugestões do Mineda:
-
-- TODO
-
-<details>
-<summary>Comunicação com o cliente</summary>
-<b>(xx/xx)</b>
-<br />
-Informamos ao cliente:
-
-```
-TODO
 ```
 </details>
