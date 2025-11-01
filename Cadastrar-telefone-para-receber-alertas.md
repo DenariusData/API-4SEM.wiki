@@ -4,8 +4,7 @@
 4. Enviar qualquer mensagem (ex: "oi", "teste", etc.)
 5. Abra o link abaixo para extrair o ID
 
-[Link Telegram](https://api.telegram.org/bot8431856660:AAF1cpYBSPDHbm3Tndgt_QcBv5iiU0B_qF
-U/getUpdates)
+[Link Telegram](https://api.telegram.org/bot8431856660:AAF1cpYBSPDHbm3Tndgt_QcBv5iiU0B_qFU/getUpdates)
 
 Vai aparecer um JSON.
 
