@@ -34,5 +34,5 @@ Vai aparecer um JSON.
 ```
 telegram.bot.token=8431856660:AAF1cpYBSPDHbm3Tndgt_QcBv5iiU0B_qFU
 telegram.bot.username=Gestor_01_bot
-telegram.chat.id=1234567890 ← SUBSTITUA PELO SEU TOKEN!
+telegram.chat.id=1234567890 ← ADICIONE ",SEU_TOKEN_AQUI" SEU TOKEN!
 ```
